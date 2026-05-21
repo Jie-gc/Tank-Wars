@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tank Wars</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hud">
+        <div>
+          <h1>Tank Wars</h1>
+          <p>方向键 / WASD 移动，空格射击</p>
+        </div>
+        <div class="stats">
+          <span id="enemyCount">敌人：0</span>
+          <button id="restartBtn" type="button">重新开始</button>
+        </div>
+      </header>
+
+      <section class="stage-wrap">
+        <canvas id="game" width="900" height="600" aria-label="坦克大战游戏画布"></canvas>
+        <div id="overlay" class="overlay hidden">
+          <div class="panel">
+            <h2 id="resultTitle">结束</h2>
+            <p id="resultText"></p>
+            <button id="playAgainBtn" type="button">再来一局</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
